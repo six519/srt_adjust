@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools", "setuptools-scm"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "srt_adjust"
+version = "0.0.1"
+description = "Adjust the SRT (subtitle) file time in milliseconds."
+readme = "README.rst"
+authors = [{ name = "Ferdinand Silva", email = "ferdinandsilva@ferdinandsilva.com" }]
+requires-python = ">=3.9"
+classifiers = [
+    "Intended Audience :: Developers",
+    "Natural Language :: English",
+    "Programming Language :: Python",
+    "Programming Language :: Python :: 3",
+]
+
+[project.urls]
+Home = "https://github.com/six519/srt_adjust"
+
+[project.scripts]
+srt_adjust = "srt_adjust:run"
